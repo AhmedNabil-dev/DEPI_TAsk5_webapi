@@ -1,0 +1,6 @@
+@Depi_S5_Authentication_HostAddress = http://localhost:5265
+
+GET {{Depi_S5_Authentication_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

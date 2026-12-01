@@ -1,0 +1,128 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Depi_fullstack\\Tech\\C#\\Web API\\Session 05\\Depi_S5_Authentication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{360676DD-9A3D-6ECA-5E01-6CF7CB0AD0D3}|Depi_S5_Authentication\\Depi_S5_Authentication.csproj|c:\\depi_fullstack\\tech\\c#\\web api\\session 05\\depi_s5_authentication\\depi_s5_authentication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{360676DD-9A3D-6ECA-5E01-6CF7CB0AD0D3}|Depi_S5_Authentication\\Depi_S5_Authentication.csproj|solutionrelative:depi_s5_authentication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{360676DD-9A3D-6ECA-5E01-6CF7CB0AD0D3}|Depi_S5_Authentication\\Depi_S5_Authentication.csproj|c:\\depi_fullstack\\tech\\c#\\web api\\session 05\\depi_s5_authentication\\depi_s5_authentication\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{360676DD-9A3D-6ECA-5E01-6CF7CB0AD0D3}|Depi_S5_Authentication\\Depi_S5_Authentication.csproj|solutionrelative:depi_s5_authentication\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{360676DD-9A3D-6ECA-5E01-6CF7CB0AD0D3}|Depi_S5_Authentication\\Depi_S5_Authentication.csproj|c:\\depi_fullstack\\tech\\c#\\web api\\session 05\\depi_s5_authentication\\depi_s5_authentication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{360676DD-9A3D-6ECA-5E01-6CF7CB0AD0D3}|Depi_S5_Authentication\\Depi_S5_Authentication.csproj|solutionrelative:depi_s5_authentication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{360676DD-9A3D-6ECA-5E01-6CF7CB0AD0D3}|Depi_S5_Authentication\\Depi_S5_Authentication.csproj|c:\\depi_fullstack\\tech\\c#\\web api\\session 05\\depi_s5_authentication\\depi_s5_authentication\\infrestraction\\data\\authenticationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{360676DD-9A3D-6ECA-5E01-6CF7CB0AD0D3}|Depi_S5_Authentication\\Depi_S5_Authentication.csproj|solutionrelative:depi_s5_authentication\\infrestraction\\data\\authenticationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{360676DD-9A3D-6ECA-5E01-6CF7CB0AD0D3}|Depi_S5_Authentication\\Depi_S5_Authentication.csproj|c:\\depi_fullstack\\tech\\c#\\web api\\session 05\\depi_s5_authentication\\depi_s5_authentication\\controllers\\acountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{360676DD-9A3D-6ECA-5E01-6CF7CB0AD0D3}|Depi_S5_Authentication\\Depi_S5_Authentication.csproj|solutionrelative:depi_s5_authentication\\controllers\\acountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c93a910a-0fa6-4307-93a4-f2bd61ec7828}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Depi_fullstack\\Tech\\C#\\Web API\\Session 05\\Depi_S5_Authentication\\Depi_S5_Authentication\\Program.cs",
+              "RelativeDocumentMoniker": "Depi_S5_Authentication\\Program.cs",
+              "ToolTip": "C:\\Depi_fullstack\\Tech\\C#\\Web API\\Session 05\\Depi_S5_Authentication\\Depi_S5_Authentication\\Program.cs",
+              "RelativeToolTip": "Depi_S5_Authentication\\Program.cs",
+              "ViewState": "AgIAABMAAADAYGZmZmYkwCYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T18:26:44.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Depi_fullstack\\Tech\\C#\\Web API\\Session 05\\Depi_S5_Authentication\\Depi_S5_Authentication\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Depi_S5_Authentication\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Depi_fullstack\\Tech\\C#\\Web API\\Session 05\\Depi_S5_Authentication\\Depi_S5_Authentication\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Depi_S5_Authentication\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-30T18:26:04.622Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Depi_fullstack\\Tech\\C#\\Web API\\Session 05\\Depi_S5_Authentication\\Depi_S5_Authentication\\appsettings.json",
+              "RelativeDocumentMoniker": "Depi_S5_Authentication\\appsettings.json",
+              "ToolTip": "C:\\Depi_fullstack\\Tech\\C#\\Web API\\Session 05\\Depi_S5_Authentication\\Depi_S5_Authentication\\appsettings.json",
+              "RelativeToolTip": "Depi_S5_Authentication\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-30T18:25:22.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthenticationDBContext.cs",
+              "DocumentMoniker": "C:\\Depi_fullstack\\Tech\\C#\\Web API\\Session 05\\Depi_S5_Authentication\\Depi_S5_Authentication\\Infrestraction\\Data\\AuthenticationDBContext.cs",
+              "RelativeDocumentMoniker": "Depi_S5_Authentication\\Infrestraction\\Data\\AuthenticationDBContext.cs",
+              "ToolTip": "C:\\Depi_fullstack\\Tech\\C#\\Web API\\Session 05\\Depi_S5_Authentication\\Depi_S5_Authentication\\Infrestraction\\Data\\AuthenticationDBContext.cs",
+              "RelativeToolTip": "Depi_S5_Authentication\\Infrestraction\\Data\\AuthenticationDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T16:35:37.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AcountController.cs",
+              "DocumentMoniker": "C:\\Depi_fullstack\\Tech\\C#\\Web API\\Session 05\\Depi_S5_Authentication\\Depi_S5_Authentication\\Controllers\\AcountController.cs",
+              "RelativeDocumentMoniker": "Depi_S5_Authentication\\Controllers\\AcountController.cs",
+              "ToolTip": "C:\\Depi_fullstack\\Tech\\C#\\Web API\\Session 05\\Depi_S5_Authentication\\Depi_S5_Authentication\\Controllers\\AcountController.cs",
+              "RelativeToolTip": "Depi_S5_Authentication\\Controllers\\AcountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T16:31:11.713Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
